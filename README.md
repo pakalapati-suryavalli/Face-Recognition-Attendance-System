@@ -3,7 +3,7 @@
 A Python-based automated attendance system using face recognition technology.
 
 ## 🛠️ Tech Stack
-- Python 3.x
+- Python 3.14
 - OpenCV
 - Tkinter
 - Pandas
